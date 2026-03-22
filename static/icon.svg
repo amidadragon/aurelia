@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#c9a84c"/>
+      <stop offset="100%" style="stop-color:#8a7433"/>
+    </linearGradient>
+  </defs>
+  <circle cx="256" cy="256" r="256" fill="#0a0a0f"/>
+  <circle cx="256" cy="256" r="220" fill="none" stroke="url(#g)" stroke-width="4"/>
+  <circle cx="256" cy="256" r="200" fill="none" stroke="url(#g)" stroke-width="1.5" opacity="0.4"/>
+  <!-- Laurel left -->
+  <path d="M160 320 C140 280, 130 240, 140 200 C150 220, 155 250, 160 280" fill="none" stroke="#c9a84c" stroke-width="3" opacity="0.6"/>
+  <path d="M140 200 C130 190, 120 195, 125 210" fill="none" stroke="#c9a84c" stroke-width="2" opacity="0.5"/>
+  <path d="M145 230 C135 220, 125 225, 130 240" fill="none" stroke="#c9a84c" stroke-width="2" opacity="0.5"/>
+  <path d="M150 260 C140 250, 130 255, 135 270" fill="none" stroke="#c9a84c" stroke-width="2" opacity="0.5"/>
+  <!-- Laurel right -->
+  <path d="M352 320 C372 280, 382 240, 372 200 C362 220, 357 250, 352 280" fill="none" stroke="#c9a84c" stroke-width="3" opacity="0.6"/>
+  <path d="M372 200 C382 190, 392 195, 387 210" fill="none" stroke="#c9a84c" stroke-width="2" opacity="0.5"/>
+  <path d="M367 230 C377 220, 387 225, 382 240" fill="none" stroke="#c9a84c" stroke-width="2" opacity="0.5"/>
+  <path d="M362 260 C372 250, 382 255, 377 270" fill="none" stroke="#c9a84c" stroke-width="2" opacity="0.5"/>
+  <!-- A -->
+  <text x="256" y="290" text-anchor="middle" font-family="Georgia, serif" font-size="160" font-weight="bold" fill="url(#g)">A</text>
+</svg>

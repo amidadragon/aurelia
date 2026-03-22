@@ -1,0 +1,15 @@
+.env
+*.pem
+*.csr
+*.srl
+*.log
+*.mp3
+*.zip
+__pycache__/
+*.pyc
+aurelius.log
+cf-tunnel.log
+san.cnf
+voice_*.mp3
+test_*.mp3
+qr_*.png

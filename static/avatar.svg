@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#0a0a0f"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f0c4a8"/>
+      <stop offset="100%" style="stop-color:#e8b090"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2a1a0a"/>
+      <stop offset="100%" style="stop-color:#1a0f05"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#c9a84c"/>
+      <stop offset="100%" style="stop-color:#a08030"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:rgba(201,168,76,0.3)"/>
+      <stop offset="100%" style="stop-color:rgba(201,168,76,0)"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <circle cx="200" cy="200" r="200" fill="url(#bg)"/>
+  <circle cx="200" cy="200" r="195" fill="none" stroke="url(#gold)" stroke-width="2" opacity="0.3"/>
+
+  <!-- Glow behind head -->
+  <circle cx="200" cy="180" r="120" fill="url(#glow)"/>
+
+  <!-- Neck -->
+  <rect x="175" y="250" width="50" height="40" rx="10" fill="url(#skin)"/>
+
+  <!-- Shoulders / dress -->
+  <ellipse cx="200" cy="330" rx="110" ry="70" fill="#8a2040"/>
+  <ellipse cx="200" cy="325" rx="100" ry="60" fill="#a02850"/>
+  <!-- Gold trim on dress -->
+  <path d="M100 330 Q200 280 300 330" fill="none" stroke="url(#gold)" stroke-width="2" opacity="0.6"/>
+
+  <!-- Face -->
+  <ellipse cx="200" cy="190" rx="72" ry="85" fill="url(#skin)"/>
+
+  <!-- Hair back -->
+  <ellipse cx="200" cy="160" rx="85" ry="90" fill="url(#hair)"/>
+
+  <!-- Face over hair -->
+  <ellipse cx="200" cy="200" rx="68" ry="78" fill="url(#skin)"/>
+
+  <!-- Hair top and sides -->
+  <path d="M115 170 Q120 90 200 80 Q280 90 285 170 Q280 130 260 120 Q240 110 200 108 Q160 110 140 120 Q120 130 115 170 Z" fill="url(#hair)"/>
+
+  <!-- Hair flowing left -->
+  <path d="M115 170 Q105 200 108 250 Q110 270 118 290 Q112 270 108 240 Q100 200 115 170 Z" fill="url(#hair)"/>
+
+  <!-- Hair flowing right -->
+  <path d="M285 170 Q295 200 292 250 Q290 270 282 290 Q288 270 292 240 Q300 200 285 170 Z" fill="url(#hair)"/>
+
+  <!-- Eyes -->
+  <ellipse cx="175" cy="195" rx="12" ry="8" fill="white"/>
+  <ellipse cx="225" cy="195" rx="12" ry="8" fill="white"/>
+  <circle cx="177" cy="195" r="5" fill="#4a3020"/>
+  <circle cx="227" cy="195" r="5" fill="#4a3020"/>
+  <circle cx="178" cy="193" r="2" fill="white"/>
+  <circle cx="228" cy="193" r="2" fill="white"/>
+
+  <!-- Eyebrows -->
+  <path d="M160 183 Q175 178 190 182" fill="none" stroke="#2a1a0a" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M210 182 Q225 178 240 183" fill="none" stroke="#2a1a0a" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Nose -->
+  <path d="M198 210 Q200 218 202 210" fill="none" stroke="#d4a080" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Lips -->
+  <path d="M182 232 Q192 226 200 228 Q208 226 218 232" fill="none" stroke="#c06060" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M182 232 Q192 238 200 237 Q208 238 218 232" fill="#c06060" opacity="0.4"/>
+
+  <!-- Subtle smile -->
+  <path d="M185 234 Q200 242 215 234" fill="none" stroke="#b05050" stroke-width="1" opacity="0.3"/>
+
+  <!-- Gold earrings -->
+  <circle cx="128" cy="210" r="5" fill="url(#gold)"/>
+  <circle cx="272" cy="210" r="5" fill="url(#gold)"/>
+
+  <!-- Gold laurel crown -->
+  <path d="M155 145 Q160 130 170 135 Q165 125 175 125 Q172 115 182 118 Q182 108 192 112 Q195 102 205 108 Q210 100 218 108 Q222 102 228 112 Q232 108 238 118 Q240 115 248 125 Q250 125 255 135 Q260 130 265 145" fill="none" stroke="url(#gold)" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Small gold leaves -->
+  <path d="M160 140 Q155 132 162 128" fill="none" stroke="url(#gold)" stroke-width="1.5" opacity="0.6"/>
+  <path d="M260 140 Q265 132 258 128" fill="none" stroke="url(#gold)" stroke-width="1.5" opacity="0.6"/>
+
+  <!-- Necklace -->
+  <path d="M150 300 Q175 315 200 318 Q225 315 250 300" fill="none" stroke="url(#gold)" stroke-width="2"/>
+  <circle cx="200" cy="319" r="6" fill="url(#gold)"/>
+</svg>
